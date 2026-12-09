@@ -1,6 +1,6 @@
 
 async function fetchData() {
-    let res = await fetch("http://localhost:3000/student")
+    let res = await fetch("https://user-adminportal-api.onrender.com/student")
     try {
         if (!res.ok) {
             throw new Error("something went wrong");
@@ -51,7 +51,7 @@ async function showData(data) {
 //delete data
 
 async function deleteData(id) {
-    let res = await fetch(`http://localhost:3000/student/${id}`, { "method": "DELETE" })
+    let res = await fetch(`https://user-adminportal-api.onrender.com/student/${id}`, { "method": "DELETE" })
     try {
 
         if (!res.ok) {
@@ -76,7 +76,7 @@ async function editData(id) {
     let studentName = document.getElementById("name")
     let image = document.getElementById("image")
 
-    let res = await fetch(`http://localhost:3000/student/${id}`)
+    let res = await fetch(`https://user-adminportal-api.onrender.com/student/${id}`)
     try {
         if (!res.ok) {
             throw new Error("Data not getting into input fields");
@@ -106,7 +106,7 @@ async function saveData() {
     }
 
     let stMethod = studentId ? "PUT" : "POST";
-    const URL = studentId ? `http://localhost:3000/student/${studentId}` : "http://localhost:3000/student"
+    const URL = studentId ? `https://user-adminportal-api.onrender.com/student/${studentId}` : "https://user-adminportal-api.onrender.com/student"
 
     let res = await fetch(URL, {
         "method": stMethod,

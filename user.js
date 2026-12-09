@@ -1,6 +1,6 @@
 async function displayData() {
 
-    let res = await fetch("http://localhost:3000/student")
+    let res = await fetch("https://user-adminportal-api.onrender.com/student")
 
     try {
         if (!res.ok) {
