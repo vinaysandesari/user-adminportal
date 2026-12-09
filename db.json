@@ -1,0 +1,30 @@
+{
+  "student": [
+    {
+      "name": "kondal vk",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Rohit_Gurunath_Sharma_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "id": "1"
+    },
+    {
+      "id": "3",
+      "name": "akash",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4e5_dosmTxs04PtVQiTb9iJUvPmLb1pJQ2N49kYonTsImfYsIx7nq3DA&s=10"
+    },
+    {
+      "name": "bhadru",
+      "image": "https://static.vecteezy.com/system/resources/thumbnails/047/022/515/small/brown-horse-running-through-field-of-grass-on-sunny-day-free-photo.jpeg",
+      "id": "4"
+    },
+    {
+      "id": "ec55",
+      "name": "lokesh",
+      "image": "https://i.natgeofe.com/n/8257db7b-ccbb-4b42-a319-9ff4e135fc48/01-macaque-selfie-naruto-indonesia.jpg"
+    },
+    {
+      "name": "vinay",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToDa1gbOzh_Btgs679Tzoq4QZ7e_cAIxc_ud_41s6LxQ&s=10",
+      "id": "XU02D0Cmw_k"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
